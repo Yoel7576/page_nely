@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- 1. Codificación de caracteres -->
+  <meta charset="UTF-8">
+
+  <!-- 2. Título de la página (aparece en la pestaña del navegador) -->
+  <title>DUYEEN Servicios Generales</title>
+
+  <!-- 3. Metaetiquetas básicas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DUYEEN - Servicios de construcción, supervisión y proyectos.">
+  <meta name="author" content="DUYEEN">
+  <meta name="keywords" content="construcción, ingeniería, supervisión">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles/styles.css">
+
+  <!-- Fuentes e íconos -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="image/icon.jpeg" type="image/icon">
+
+  <!-- JS (deferred) -->
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- HEADER (mantiene tu estructura original) -->
+  <header class="encabezado">
+    <!-- TOPBAR -->
+    <section class="topbar">
+      <div class="contacto">
+        <p><i class="fa-solid fa-envelope"></i> yoeld5756@gmail.com</p>
+        <p><i class="fa-solid fa-phone"></i> 945 255 035</p>
+      </div>
+
+      <div class="usuario">
+        <p><i class="fa-solid fa-user"></i> Iniciar sesión</p>
+        <p><i class="fa-solid fa-right-to-bracket"></i> Regístrate</p>
+      </div>
+    </section>
+
+    <!-- LOGO + INFO -->
+    <section class="logo-info">
+      <div class="logo">
+        <img src="image/logo.jpg" alt="Logo Empresa">
+        <div class="titulo">
+          <h1>DUYEEN</h1>
+          <p>SERVICIOS GENERALES</p>
+        </div>
+      </div>
+
+      <div class="contact-info">
+        <div class="info-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <div>
+            <h4>Nuestra Ubicación</h4>
+            <a href="https://www.google.com/maps" target="_blank">Chachapoyas</a>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <h4>Número de teléfono</h4>
+            <a href="tel:+51914813289">914 813 289</a>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <i class="fa-solid fa-clock"></i>
+          <div>
+            <h4>Horario de atención</h4>
+            <p>Lun - Sáb: 08:30 - 20:00</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NAVEGACIÓN -->
+    <nav class="navegacion">
+      <div class="menu-toggle" id="menu-toggle" aria-controls="menu-list" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+      <ul id="menu-list" role="menubar">
+        <li role="none"><a role="menuitem" href="#about">Acerca de</a></li>
+        <li role="none"><a role="menuitem" href="#servicios">Servicios</a></li>
+        <li role="none"><a role="menuitem" href="#projects-section">Proyectos</a></li>
+        <li role="none"><a role="menuitem" href="#team-section">Equipo</a></li>
+        <li role="none"><a role="menuitem" href="#testimonials-section">Valoraciones</a></li>
+        <li role="none"><a role="menuitem" href="#contact">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN (mejorado y enlazado) -->
+  <main class="main-content">
+
+    <!-- HERO -->
+    <section id="hero" class="hero-section">
+      <div class="hero-video" aria-hidden="true">
+        <iframe
+          src="https://www.youtube.com/embed/F-3DIikjKjg?autoplay=1&mute=1&loop=1&playlist=F-3DIikjKjg&controls=0&modestbranding=1&showinfo=0&fs=0&rel=0&iv_load_policy=3&disablekb=1"
+          title="Video institucional DUYEEN"
+          frameborder="0"
+          allow="autoplay; fullscreen"
+          allowfullscreen
+          loading="lazy">></iframe>
+      </div>
+
+      <div class="hero-overlay">
+        <h1>DUYEEN SERVICIOS GENERALES</h1>
+        <p>Construimos tus sueños con pasión, seguridad y compromiso.</p>
+        <a href="#servicios" class="btn-orange">Descubrir más</a>
+      </div>
+    </section>
+
+    <!-- Separator (bottom) -->
+    <img src="image/scale-bottom.png" alt="" class="section-divider bottom" loading="lazy">
+
+    <!-- ABOUT / ACERCA DE -->
+    <section id="about" class="section about-section fade-in">
+      <div class="inner">
+        <h2>Acerca de DUYEEN</h2>
+        <p>Somos una empresa especializada en proyectos de construcción y supervisión, orientados a la calidad, seguridad y sostenibilidad.</p>
+        <div class="about-grid">
+          <div class="about-item">
+            <i class="fa-solid fa-building"></i>
+            <h3>Ingeniería</h3>
+            <p>Diseño estructural y soluciones técnicas.</p>
+          </div>
+          <div class="about-item">
+            <i class="fa-solid fa-hard-hat"></i>
+            <h3>Construcción</h3>
+            <p>Obra civil, edificaciones y mantenimiento.</p>
+          </div>
+          <div class="about-item">
+            <i class="fa-solid fa-leaf"></i>
+            <h3>Sostenibilidad</h3>
+            <p>Buenas prácticas y cumplimiento ambiental.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Separator top -->
+    <img src="image/scale-top.png" alt="" class="section-divider top" loading="lazy">
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="services-section fade-in">
+      <div class="inner">
+        <h2>Nuestros Servicios</h2>
+        <p>Proveemos soluciones integrales en ingeniería, construcción y supervisión.</p>
+
+        <div class="service-grid">
+          <article class="service-card" tabindex="0">
+            <img src="image/servicio1.jpg" alt="Construcción Civil" loading="lazy">
+            <h3>Construcción Civil</h3>
+            <p>Edificación de estructuras sólidas con control de calidad.</p>
+          </article>
+
+          <article class="service-card" tabindex="0">
+            <img src="image/servicio2.jpg" alt="Obras Hidráulicas" loading="lazy">
+            <h3>Obras Hidráulicas</h3>
+            <p>Diseño y ejecución de drenajes, canales y reservorios.</p>
+          </article>
+
+          <article class="service-card" tabindex="0">
+            <img src="image/servicio3.jpg" alt="Supervisión" loading="lazy">
+            <h3>Supervisión de Obras</h3>
+            <p>Monitoreo técnico y gestión de cumplimiento en obra.</p>
+          </article>
+        </div>
+
+        <div class="services-cta">
+          <a href="contacto.html" class="site-button">Solicita una cotización</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Separator bottom -->
+    <img src="image/scale-bottom.png" alt="" class="section-divider bottom" loading="lazy">
+
+    <!-- PROYECTOS -->
+    <section id="projects-section" class="projects-section fade-in">
+      <div class="inner">
+        <h2>Últimos Proyectos</h2>
+        <p>Revisa algunos trabajos recientes y videos de obra.</p>
+
+        <div class="project-gallery">
+          <figure class="project-item">
+            <img src="image/proyecto1.jpg" alt="Proyecto 1" loading="lazy">
+            <figcaption>Edificio Empresarial - Lima</figcaption>
+          </figure>
+
+          <figure class="project-item">
+            <img src="image/proyecto2.jpg" alt="Proyecto 2" loading="lazy">
+            <figcaption>Puente Urbano</figcaption>
+          </figure>
+
+          <figure class="project-item video-thumb" data-youtube="K1ktwpr38sY">
+            <img src="image/proyecto3.jpg" alt="Video de proyecto" loading="lazy">
+            <figcaption>Video: Avance de obra</figcaption>
+          </figure>
+
+          <figure class="project-item">
+            <img src="image/proyecto4.jpg" alt="Proyecto 4" loading="lazy">
+            <figcaption>Centro Médico</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Separator top -->
+    <img src="image/scale-top.png" alt="" class="section-divider top" loading="lazy">
+
+    <!-- TEAM -->
+    <section id="team-section" class="team-section fade-in">
+      <div class="inner">
+        <h2>Nuestro Equipo</h2>
+        <p>Profesionales altamente calificados comprometidos con la excelencia.</p>
+
+        <div class="team-grid">
+          <div class="team-member">
+            <img src="image/arquitecto.jpg" alt="Ted Ramírez" loading="lazy">
+            <h3>Teodolfo Mendoza</h3>
+            <p>Arquitecto</p>
+          </div>
+
+          <div class="team-member">
+            <img src="image/ingeniero2.jpg" alt="Nélida Díaz" loading="lazy">
+            <h3>Nelida Díaz</h3>
+            <p>Arquitecta - Jefa de Proyectos</p>
+          </div>
+
+          <div class="team-member">
+            <img src="image/ingeniero3.jpg" alt="Yoel Díaz" loading="lazy">
+            <h3>Yoel Díaz</h3>
+            <p>Coordinador General</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Separator bottom -->
+    <img src="image/scale-bottom.png" alt="" class="section-divider bottom" loading="lazy">
+
+    <!-- TESTIMONIOS -->
+    <section id="testimonials-section" class="testimonials-section fade-in">
+      <div class="inner">
+        <h2>Lo que dicen nuestros clientes</h2>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial">
+            <p>“Excelente servicio, muy profesionales y atentos en todo momento.”</p>
+            <cite>- Carlos López</cite>
+          </blockquote>
+
+          <blockquote class="testimonial">
+            <p>“El equipo de DUYEEN cumplió con todo lo prometido. Altamente recomendados.”</p>
+            <cite>- Ana Martínez</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Separator top -->
+    <img src="image/scale-top.png" alt="" class="section-divider top" loading="lazy">
+
+    <!-- CONTACTO -->
+    <section id="contact" class="contact-section fade-in">
+      <div class="inner">
+        <h2>Contáctanos</h2>
+        <p>Solicita información, cotizaciones o visita a obra.</p>
+
+        <div class="contact-grid">
+          <form id="contact-form" class="contact-form">
+            <input type="text" name="name" placeholder="Nombre" required>
+            <input type="email" name="email" placeholder="Correo electrónico" required>
+            <input type="tel" name="phone" placeholder="Teléfono">
+            <textarea name="message" rows="5" placeholder="Mensaje"></textarea>
+            <button type="submit" class="site-button">Enviar mensaje</button>
+          </form>
+
+          <div class="contact-info-panel">
+            <h3>Oficina</h3>
+            <p><i class="fa fa-map-marker"></i> Av. Amazonas 123, Lima, Perú</p>
+            <p><i class="fa fa-phone"></i> +51 955 888 958</p>
+            <p><i class="fa fa-envelope"></i> info@duyeen.com</p>
+            <div class="map-placeholder">
+              <!-- Si luego quieres, puedes incrustar Google Maps aquí -->
+              <img src="image/map-placeholder.jpg" alt="Mapa" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- CALL-TO-ACTION (mantengo tu bloque original sin modificar contenido) -->
+  <div class="call-to-action-wrap call-to-action-skew site-bg-primary bg-no-repeat" style="background-image:url(image/bg-4.png);">
+    <div class="cta-inner">
+      <h4>Estamos listos para construir tu sueño, cuéntanos más sobre tu proyecto</h4>
+      <p>Déjanos tus datos y te contactaremos para una evaluación sin compromiso.</p>
+      <a href="#contact" class="site-button">Contáctanos</a>
+    </div>
+  </div>
+
+  <!-- FOOTER (mantengo tu footer visual, mejor integrado) -->
+  <footer class="footer">
+    <div class="footer-overlay"></div>
+    <div class="footer-container">
+      <div class="footer-left fade-in">
+        <h2 class="footer-title">DUYEEN CONSTRUCTION</h2>
+        <p>Construimos con pasión, precisión y compromiso. Nuestra misión es materializar tus proyectos con calidad y seguridad.</p>
+        <ul class="social-icons">
+          <li><a href="#" class="fa fa-facebook" aria-label="Facebook"></a></li>
+          <li><a href="#" class="fa fa-instagram" aria-label="Instagram"></a></li>
+          <li><a href="#" class="fa fa-linkedin" aria-label="LinkedIn"></a></li>
+          <li><a href="#" class="fa fa-youtube" aria-label="YouTube"></a></li>
+        </ul>
+      </div>
+
+      <div class="footer-right fade-in">
+        <h3>Contáctanos</h3>
+        <ul class="contact-info">
+          <li><i class="fa fa-map-marker"></i> Av. Amazonas 123, Lima, Perú</li>
+          <li><i class="fa fa-phone"></i> +51 955 888 958</li>
+          <li><i class="fa fa-envelope"></i> info@duyeen.com</li>
+        </ul>
+
+        <form class="newsletter" id="newsletter-form">
+          <input type="email" placeholder="Tu correo electrónico" required>
+          <button type="submit">Suscribirse</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2025 DUYEEN. Todos los derechos reservados. Diseñado por <span>Yoel Diaz</span>.
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button id="backToTop" title="Ir arriba"><i class="fa fa-chevron-up"></i></button>
+
+  <!-- Lightbox modal (hidden) -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <div class="lightbox-content" role="dialog" aria-modal="true">
+      <button class="lightbox-close" aria-label="Cerrar">&times;</button>
+      <div class="lightbox-body"></div>
+    </div>
+  </div>
+
+</body>
+</html>
